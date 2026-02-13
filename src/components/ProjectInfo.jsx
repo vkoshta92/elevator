@@ -20,7 +20,7 @@ export default function ProjectInfo({ ceiling, handrail }) {
 
   return (
     <>
-      {/* FORM + SUMMARY */}
+     
       <div
         ref={pdfRef}
         style={{
@@ -35,7 +35,7 @@ export default function ProjectInfo({ ceiling, handrail }) {
           Project Information
         </h2>
 
-        {/* INPUT GROUP */}
+ 
         <div className="form-group">
           <label>Project Name</label>
           <input
@@ -56,7 +56,7 @@ export default function ProjectInfo({ ceiling, handrail }) {
           />
         </div>
 
-        {/* SUMMARY SELECTED */}
+       
         <div className="summary-section">
           <p><strong>Ceiling:</strong> {ceiling?.name || "Not selected"}</p>
           <p><strong>Handrail:</strong> {handrail?.name || "Not selected"}</p>

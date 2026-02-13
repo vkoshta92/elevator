@@ -19,7 +19,7 @@ export default function Handrails({ handrails = [], onSelect }) {
             key={item._id}
             onClick={() => {
               console.log("HANDRAIL CLICKED:", item.handimage);
-              onSelect(item); // 🔥 THIS CHANGES PREVIEW
+              onSelect(item); 
             }}
             style={{
               border: "1px solid #ccc",
@@ -29,11 +29,11 @@ export default function Handrails({ handrails = [], onSelect }) {
             }}
           >
             <img
-              src={item.thumbimage}   // 🔥 THUMB IMAGE ONLY
+              src={item.thumbimage}   
               alt={item.name}
               style={{
                 width: "100%",
-                height: 80,          // 🔥 REQUIRED
+                height: 80,          
                 objectFit: "contain",
                 display: "block"
               }}
